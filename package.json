@@ -1,0 +1,30 @@
+{
+  "name": "wristlight",
+  "author": "Thilo Fromm",
+  "version": "1.0.0",
+  "keywords": ["pebble-app", "tool", "utility", "light", "torch"],
+  "private": true,
+  "dependencies": {},
+  "pebble": {
+    "displayName": "wristlight",
+    "uuid": "68c047f3-d8a2-40a5-8ee9-6edc53815ddd",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+      "aplite",
+      "basalt",
+      "chalk",
+      "diorite",
+      "emery"
+    ],
+    "watchapp": {
+      "watchface": false
+    },
+    "messageKeys": [
+      "dummy"
+    ],
+    "resources": {
+      "media": []
+    }
+  }
+}

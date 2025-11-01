@@ -1,0 +1,6 @@
+# Build artifacts
+.lock-waf*
+tags
+build/
+dist/
+dist.zip
